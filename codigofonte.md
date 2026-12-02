@@ -1,0 +1,1 @@
+Como se fosse o código fonte do programa.
